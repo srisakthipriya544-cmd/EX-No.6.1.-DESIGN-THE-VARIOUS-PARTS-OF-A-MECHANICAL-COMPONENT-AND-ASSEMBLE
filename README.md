@@ -25,14 +25,14 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-<img width="332" height="354" alt="image" src="https://github.com/user-attachments/assets/32d904a9-c58d-43c9-8740-91b004934dc2" />
-<img width="316" height="286" alt="image" src="https://github.com/user-attachments/assets/e4223705-032d-4e64-ac1f-a48fb8896528" />
-<img width="561" height="310" alt="image" src="https://github.com/user-attachments/assets/f9e95c67-8ca4-4834-a110-437a72b4ddf8" />
-<img width="493" height="423" alt="image" src="https://github.com/user-attachments/assets/23ff1c89-e430-4408-b652-eb339b45a571" />
-<img width="564" height="404" alt="image" src="https://github.com/user-attachments/assets/debb5074-32dd-47a9-9063-027e6103299a" />
-<img width="889" height="489" alt="image" src="https://github.com/user-attachments/assets/ab553013-dc95-4078-b759-f1b53f8f3291" />
-<img width="867" height="728" alt="image" src="https://github.com/user-attachments/assets/6b7bd04f-a4f9-40be-acfe-a04940b80b8d" />
-<img width="818" height="637" alt="image" src="https://github.com/user-attachments/assets/04c1f709-35b3-41a3-81c7-300ffed858b1" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/32d904a9-c58d-43c9-8740-91b004934dc2" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/e4223705-032d-4e64-ac1f-a48fb8896528" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/f9e95c67-8ca4-4834-a110-437a72b4ddf8" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/23ff1c89-e430-4408-b652-eb339b45a571" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/debb5074-32dd-47a9-9063-027e6103299a" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/ab553013-dc95-4078-b759-f1b53f8f3291" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/6b7bd04f-a4f9-40be-acfe-a04940b80b8d" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/04c1f709-35b3-41a3-81c7-300ffed858b1" />
 
 
 1.Choose a plane, draw the main outline, and set its outer dimensions.
